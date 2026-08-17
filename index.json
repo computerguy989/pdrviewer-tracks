@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC0-1.0",
+  "tracks": [
+    {
+      "name": "Road Atlanta",
+      "file": "tracks/road-atlanta.gpx",
+      "location": "Braselton, Georgia, USA",
+      "lengthMeters": 4060.3,
+      "waypoints": 1108,
+      "startLat": 34.143156,
+      "startLon": -83.818682,
+      "contributor": "computerguy989"
+    },
+    {
+      "name": "Daytona Rolex 24",
+      "file": "tracks/daytona-rolex-24.gpx",
+      "location": "Daytona Beach, Florida, USA",
+      "lengthMeters": 5721.5,
+      "waypoints": 1345,
+      "startLat": 29.187673,
+      "startLon": -81.072756,
+      "contributor": "computerguy989"
+    }
+  ]
+}
